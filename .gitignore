@@ -1,0 +1,9 @@
+crowdhuman_work/
+raw/
+crowdhuman_5k_yolo/
+runs/
+*.zip
+*.odgt
+*.pt
+__pycache__/
+.ipynb_checkpoints/
